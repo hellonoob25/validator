@@ -27,3 +27,6 @@ The output jar is written to `build/libs/`.
 
 ## Author
 - IMsbDEV — [t.me/IMsbDEV](https://t.me/IMsbDEV)
+
+## ?
+一個模擬的驗證器 還沒有功能 未來也不會有功能我想

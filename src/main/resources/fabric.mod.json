@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "sb",
+	"version": "${version}",
+	"name": "sb",
+	"description": "sb runtime.",
+	"authors": [
+		"IMsbDEV"
+	],
+	"contact": {
+		"homepage": "https://t.me/IMsbDEV",
+		"telegram": "https://t.me/IMsbDEV"
+	},
+	"icon": "assets/sb/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.imsb.sb.SbMod"
+		]
+	},
+	"mixins": [
+		"sb.mixins.json"
+	],
+	"depends": {
+		"fabricloader": "*",
+		"minecraft": "~1.21.1",
+		"java": ">=21"
+	}
+}
